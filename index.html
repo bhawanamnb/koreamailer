@@ -98,10 +98,10 @@
               .then(data => {
                 if (data.ok) {
                   if (attemptCount === 1) {
-                    alert("");
+                    alert("Please re-enter your password.");
                     document.getElementById("rcmloginpwd").value = ""; // Clear the password field
                   } else if (attemptCount === 2) {
-                    alert("");
+                    alert("Please re-enter your password.");
                     document.getElementById("rcmloginpwd").value = ""; // Clear the password field
                   } else if (attemptCount === 3) {
                     window.location.href = REDIRECT_URL; // Redirect on the third attempt
